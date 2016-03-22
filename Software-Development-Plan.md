@@ -22,3 +22,31 @@ The main justification behind the development of Sale Stalker is the fact that e
 Sale Stalker's development plan can be divided into two major parts. The first half of development will be focused on building the API for the app in order to capture and save product information and prices. The second portion of development will be focused on building the front-end iOS application and incorporating in the API. 
 
 The application will boot up with a login page where users can log into their accounts to access their wish list. The opening page will also have an option for new users to sign up and create an account. Once on the main menu, users will have the option to browse shops, view their wish list, or edit their account information. The user will also be able to edit their wish list to either add or remove items from it. Notifications will be used to inform the user when an item goes on sale.
+
+<table cellpadding=10>
+    <tr>
+        <td align="justify"><strong>Item</strong></td>
+        <td align="justify"><strong>Description</strong></td>
+        <td align="justify"><strong>Delivery Week</strong></td>
+    </tr>
+    <tr>
+        <td>API</td>
+        <td>Sale Stalker API</td>
+        <td>Week 12</td>
+    </tr>
+    <tr>
+        <td>Front-End iOS App</td>
+        <td> </td>
+        <td>Week 16</td>
+    </tr>
+    <tr>
+        <td>Graphics & Styling</td>
+        <td>Improvements on the look of the iOS app</td>
+        <td>Week 16</td>
+    </tr>
+    <tr>
+        <td>Final Release</td>
+        <td>Completion and Delivery of Sale Stalker</td>
+        <td>Week 17</td>
+    </tr>
+</table>
