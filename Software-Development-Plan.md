@@ -35,14 +35,14 @@ The application will boot up with a login page where users can log into their ac
         <td>Week 12</td>
     </tr>
     <tr>
-        <td>Front-End iOS App</td>
-        <td> </td>
+        <td>Mobile Client</td>
+        <td>Front end iOS app</td>
         <td>Week 16</td>
     </tr>
     <tr>
         <td>Graphics & Styling</td>
         <td>Improvements on the look of the iOS app</td>
-        <td>Week 16</td>
+        <td>Week 17</td>
     </tr>
     <tr>
         <td>Final Release</td>
