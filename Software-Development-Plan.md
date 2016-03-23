@@ -96,7 +96,7 @@ This sections provides an outline of how project development will be organized b
 This application requires the user to create his or her own account in order to store the items that they want to monitor. Firebase will be used to store the user login information and user data including the product information. Firebase authenticates users with only client-side code so there is no need to perform operations on the backend.
 
 ### 4.3.2 API
-The API is the core for all data manipulation for Sale Stalker so its development has precedence before the front-end mobile client. The API allows for users to add items of interest to them from a retailer's website. It extracts the product information from the given webpage to be stored in the user's account.
+The API is the core for all data manipulation for Sale Stalker so its development has precedence over the front-end mobile client. The API allows for users to add items of interest to them from a retailer's website. It extracts the product information from the given webpage to be stored in the user's account.
 
 ### 4.3.3 iOS Mobile App
 Once the API is completed, development will be primarily focused on incorporating it with the front-end mobile client. Sale Stalker will be accessed by users through this application and depends on a complete API for functionality. Development of the iOS mobile application will be broken down into the follow parts:
