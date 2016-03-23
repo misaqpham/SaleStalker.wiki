@@ -104,3 +104,37 @@ Once the API is completed, development will be primarily focused on incorporatin
 1. Wish List View: Product information is displayed and list manipulation is functioning
 2. Browse View: Viewing and addition of products from retail sites
 3. Account/Settings View: Account Management
+
+## 4.4 Schedule
+This section provides schedule information for Ricetta.
+
+###4.4.1 GANTT Chart
+coming soon...
+
+###4.4.2 Task/Resource Table
+<table cellpadding=10>
+    <tr>
+        <td align="justify"><strong>Task</strong></td>
+        <td align="justify"><strong>Resource</strong></td>
+    </tr>
+    <tr>
+        <td>Initial Planning</td>
+        <td>Xcode, Microsoft Word to record requirements</td>
+    </tr>
+    <tr>
+        <td>User Login & Authentication</td>
+        <td>Firebase</td>
+    </tr>
+    <tr>
+        <td>API Planning</td>
+        <td>import.io</td>
+    </tr>
+    <tr>
+        <td>Mobile iOS Application</td>
+        <td>Xcode, Simulator</td>
+    </tr>
+    <tr>
+        <td>Final Delivery</td>
+        <td>Mobile iOS Device</td>
+    </tr>
+</table>
