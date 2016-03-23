@@ -85,6 +85,6 @@ Software resources used in Sale Stalker are defined in this section of the devel
 * Firebase DB - performs user authentication and stores user information
 
 ####4.2.2.3 Miscellaneous
-* Xcode Version 7.2.17 - Primary Text Editor and IDE
-* Simulator Version 9.2 - Prototypes and test builds of the app
+* Xcode Version 7.2.17 - primary Text Editor and IDE
+* Simulator Version 9.2 - prototypes and test builds of the app
 * Github for Mac - version control
