@@ -78,10 +78,10 @@ Sale Stalker is an iOS mobile application that can be accessed through an iPhone
 ###4.2.2 Software Resources
 Software resources used in Sale Stalker are defined in this section of the development plan. 
 ####4.2.2.1 API
-*import.io - REST API framework to query and extract webpage data
+* import.io - REST API framework to query and extract webpage data
 ####4.2.2.2 Database
 * Firebase DB - performs user authentication and stores user information
 ####4.2.2.3 Miscellaneous
-*Xcode Version 7.2.17 - Primary Text Editor and IDE
-*Simulator Version 9.2 - Prototypes and test builds of the app
+* Xcode Version 7.2.17 - Primary Text Editor and IDE
+* Simulator Version 9.2 - Prototypes and test builds of the app
 * Github for Mac - version control
