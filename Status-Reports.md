@@ -34,3 +34,19 @@
 ##Risks/Concerns/Problems
 * Never worked with an API before
 * Two graphics assignments due on Tuesday and those are usually very time consuming
+
+# Written Status Report 3
+## General Information
+* Name: Misa Pham
+* Project Name: Sale Stalker
+* Date: March 29, 2015
+* Period Covered: 3/22-3/29
+
+##Accomplishments Since Last Report
+* Graphics homework took a lot longer than anticipated so most of the break was spent working on that.
+
+##Scheduled Tasks to be Done
+* Incorporate API into the application
+
+##Risks/Concerns/Problems
+* Never worked with an API before
