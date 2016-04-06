@@ -21,7 +21,7 @@ The main justification behind the development of Sale Stalker is the fact that e
 
 Sale Stalker's development plan can be divided into two major parts. The first half of development will be focused on building the API for the app in order to capture and save product information and prices. The second portion of development will be focused on building the front-end iOS application and incorporating in the API. 
 
-The application will boot up with a login page where users can log into their accounts to access their wish list. The opening page will also have an option for new users to sign up and create an account. Once on the main menu, users will have the option to browse shops, view their wish list, or edit their account information. The user will also be able to edit their wish list to either add or remove items from it. Notifications will be used to inform the user when an item goes on sale.
+The application will boot up with a login page where users can log into their accounts to access their wish list. The opening page will also have an option for new users to sign up and create an account. Once on the main menu, users will have the option to browse shops, view their wish list, or edit their account information. Users will also be able to edit their wish list to either add or remove items from it. Notifications will be used to inform the user when an item goes on sale.
 
 <table cellpadding=10>
     <tr>
@@ -70,9 +70,11 @@ The application will boot up with a login page where users can log into their ac
     - Includes any final changes to API, iOS app and styling
 
 ## 4.2 Project Resources
-The necessary resources to complete Sale Stalker will be discussed in this section.
+The necessary resources to complete Sale Stalker are discussed in this section.
 ### 4.2.1 Hardware Resources
-####4.2.1.1 Mobile
+####4.2.1.1 Macbook
+The development of Sale Stalker is done on a Macintosh laptop running Xcode Version 7.3 and Simulator Version 9.3.
+####4.2.1.2 Mobile
 Sale Stalker is an iOS mobile application that can be accessed through an iPhone or iPad running iOS 9.0+.
 
 ###4.2.2 Software Resources
@@ -90,10 +92,10 @@ Software resources used in Sale Stalker are defined in this section of the devel
 * Github for Mac - version control
 
 ## 4.3 Project Organization
-This sections provides an outline of how project development will be organized based off the major functions that make up the application.
+This section provides an outline of how project development will be organized based off the major functions that make up the application.
 
 ### 4.3.1 User Login
-This application requires the user to create his or her own account in order to store the items that they want to monitor. Firebase will be used to store the user login information and user data including the product information. Firebase authenticates users with only client-side code so there is no need to perform operations on the backend.
+This application requires the user to create an account in order to store the items that they want to monitor. Firebase will be used to store the user login information and user data including the product information. Firebase authenticates users with only client-side code so there is no need to perform operations on the backend.
 
 ### 4.3.2 API
 The API is the core for all data manipulation for Sale Stalker so its development has precedence over the front-end mobile client. The API allows for users to add items of interest to them from a retailer's website. It extracts the product information from the given webpage to be stored in the user's account.
@@ -106,7 +108,7 @@ Once the API is completed, development will be primarily focused on incorporatin
 3. Account/Settings View: Account Management
 
 ## 4.4 Schedule
-This section provides schedule information for Ricetta.
+This section provides schedule information for Sale Stalker.
 
 ###4.4.1 GANTT Chart
 coming soon...
