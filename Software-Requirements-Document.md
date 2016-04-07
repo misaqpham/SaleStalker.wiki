@@ -1,4 +1,4 @@
-#1. Sale Stalker Software Requirements Specification
+# Sale Stalker Software Requirements Specification
 
 #1.1 Introduction
 
