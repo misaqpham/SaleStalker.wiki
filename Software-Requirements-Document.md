@@ -75,14 +75,17 @@ The actions that may be performed by the user will include:
 ##1.3.3 Notifications
 ###1.3.3.1 Price alerts shall occur once a day.
 *  Price alerts will occur only if an item has decreased in price.
+
 ###1.3.3.2 The notification shall open up the application when requested by the user.
 The notification will open up the application in the following ways:
 *  The notification banner is pressed
 *  The "Ok" option is pressed on a notification badge
+
 ###1.3.3.3 The notification shall not open up the application when requested by the user.
 The notification will be ignored in the following way:
 *  The notification banner is swiped up and hidden
 *  The "Cancel" option is pressed on a notification badge
+
 ###1.3.3.4 Ignored notifications shall be displayed in the notifications bar of the mobile device unless cleared by the user.
 The notifications will be cleared by the user in the following ways:
 *  Clicking on the notification to open the app
