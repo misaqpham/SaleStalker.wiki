@@ -62,6 +62,7 @@ These settings will include the following:
 ###1.3.1.5 The application shall update the database in less than 10 seconds.
 ###1.3.1.4 The application shall return a list of items marked by the user.
 *  The user will submit the request 
+
 ###1.3.1.5 The application shall update the database when the user’s list is edited.
 The actions that may be performed by the user will include:
 *  Adding an item
