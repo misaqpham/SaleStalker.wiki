@@ -17,6 +17,7 @@ Functions will include, but are not limited to, the following:
 *  Browse retailers’ web sites
 *  Mark items to add to the list
 *  Edit account information
+
 ###1.2.1.2 The GUI shall allow the user to edit their items.
 ###1.2.1.3 The GUI shall allow the user to browse online retailers from within the application.
 ###1.2.1.4 The GUI shall provide a button to save the item to be watched in the database. 
@@ -27,6 +28,7 @@ Functions will include, but are not limited to, the following:
 ##1.2.2.1 The user shall be able to create a profile within the application.
 *  The username will be the user's email address
 *  User authentication will be performed using the user's password along with their email
+
 ##1.2.2.2 The user shall be able to login from the profile.
 ##1.2.2.3 The user shall be able to logout from the profile.
 ##1.2.2.4 The user profile shall contain all items specific to that user.
