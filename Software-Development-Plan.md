@@ -1,4 +1,4 @@
-#Software Development Plan
+![](gantChart.png)#Software Development Plan
 
 ##Table of Contents
 
