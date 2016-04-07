@@ -112,7 +112,6 @@ This section provides schedule information for Sale Stalker.
 
 ###4.4.1 GANTT Chart
 ![](cmsi402/gantChart.png)
-![](cmsi402/gantChart.png)
 
 ###4.4.2 Task/Resource Table
 <table cellpadding=10>
