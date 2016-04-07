@@ -111,7 +111,7 @@ Once the API is completed, development will be primarily focused on incorporatin
 This section provides schedule information for Sale Stalker.
 
 ###4.4.1 GANTT Chart
-![[https://github.com/misaqpham/cmsi402/blob/master/gantChart.png]]
+The GANTT chart can be found in the repository under the GANTT folder in either pdf or png form.
 
 ###4.4.2 Task/Resource Table
 <table cellpadding=10>
